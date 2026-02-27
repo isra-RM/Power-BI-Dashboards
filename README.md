@@ -8,7 +8,7 @@ Explore the dashboards below. Each has its own specific README files detailing t
 
 ## 📉 Data Jobs Dashboard (V1 - Comprehensive Exploration)
 
-![Data Jobs](./images/page1.png)
+![Data Jobs Dashboard](./images/page1.png)
 
 **Key Power BI Skills utilized:**
 
@@ -23,5 +23,22 @@ Explore the dashboards below. Each has its own specific README files detailing t
 - 🔖 Buttons and Bookmarks for Navigation
 - ➡️ Drill-Through Funcionality
 
-[↪️ **View Full Project 1 Details**](./Data_Jobs_v1/README.md)
+[↪️ **View Full Project 1 Details**](/Data_Jobs_v1/README.md)
 
+## 📉 Data Jobs Dashboard (V2 - Single-Page Focus)
+
+![Data Jobs Dashboard 2.0](./images/Project2_page1.png)
+
+**Key Power BI Skills utilized (advanced skills):**
+
+- 🎨 Advanced Dashboard Design (Single-Page UX & Optimization)
+- ⚙️ Complex Power Transformations
+- 🔗 Star Schema Data Modeling Principles
+- 🧮 Explicit DAX Measures ( `CALCULATE`, context modifiers)
+- 📊 Dynamic Visualizations (Parameters/Slicers)
+- 🗺️ Enhanced Geospatial Analysis
+- 🔢 Advanced KPI Cards 
+- 🖱️ Optimized Slicers and Cross-Filtering Techniques
+- ✨ Report Performance Considerations
+
+[↪️ **View Full Project 2 Details**](/Data_Jobs_v2/README.md)
